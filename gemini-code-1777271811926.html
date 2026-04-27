@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Re-Palette | 美容を通じた社会復帰支援事業</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+            <div class="badge">🏆 Sushi Tech Tokyo 2026 SBP 選出</div>
+            <h1>Re-Palette</h1>
+            <p class="subtitle">― 美容を、社会復帰のインフラへ ―</p>
+            <p class="message">一度立ち止まっても、何度でも自分を塗り直せる。</p>
+            <a href="#contact" class="btn">共創パートナーになる</a>
+        </div>
+    </header>
+
+    <section id="concept" class="container">
+        <div class="section-title" data-aos="fade-up">
+            <h2>解決する社会課題とコンセプト</h2>
+        </div>
+        <div class="flex-row">
+            <div class="text-box" data-aos="fade-right">
+                <h3>外見への自信喪失が生む社会参加の壁</h3>
+                <p>不登校やひきこもりの背景には、「外見への自信の欠如」が存在します。医療と就労支援の間に欠けている「社会に出るための自信を育む場」を、美容というアプローチで埋めていきます。</p>
+            </div>
+            <div class="image-box" data-aos="fade-left">
+                <img src="https://placehold.co/600x400/eeeeee/999999?text=Counseling+Scene" alt="カウンセリングの様子">
+            </div>
+        </div>
+    </section>
+
+    <section id="service" class="bg-light">
+        <div class="container">
+            <div class="section-title" data-aos="fade-up">
+                <h2>サービス内容（4時間のイベントフロー）</h2>
+            </div>
+            <div class="step-container">
+                <div class="step-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="step-num">01</div>
+                    <h4>アイスブレイク</h4>
+                    <p>コミュニティを形成し、緊張をほぐします。</p>
+                </div>
+                <div class="step-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="step-num">02</div>
+                    <h4>プレ・メンタリング</h4>
+                    <p>1対1の対話。パス可能ルールで安心を担保します。</p>
+                </div>
+                <div class="step-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="step-num">03</div>
+                    <h4>共創ワークショップ</h4>
+                    <p>新人美容師による施術と、学生によるセルフケアのレクチャー。</p>
+                </div>
+                <div class="step-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="step-num">04</div>
+                    <h4>アフターケア</h4>
+                    <p>ステータスカードで成長を記録し、自信を持続させます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <div class="section-title" data-aos="fade-up">
+            <h2>ご支援・ご連携のご相談</h2>
+            <p>行政・教育機関・企業・美容学校・サロン様からのご連絡をお待ちしております。</p>
+        </div>
+        <form action="/api/contact" method="POST" class="contact-form" data-aos="fade-up">
+            <input type="text" name="name" placeholder="お名前 / 企業名" required>
+            <input type="email" name="email" placeholder="メールアドレス" required>
+            <select name="partnerType">
+                <option value="education">美容教育パートナー</option>
+                <option value="government">自治体・支援団体</option>
+                <option value="sponsor">企業・スポンサー</option>
+                <option value="other">その他のお問い合わせ</option>
+            </select>
+            <textarea name="message" rows="5" placeholder="お問い合わせ内容" required></textarea>
+            <button type="submit" class="btn btn-submit">送信する</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Re-Palette. 代表：鈴木 陽大 (羽田国際高等学校)</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true, // スクロール時に1回だけアニメーションを実行
+            offset: 100
+        });
+    </script>
+</body>
+</html>
